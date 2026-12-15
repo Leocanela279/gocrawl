@@ -1,7 +1,13 @@
 package main
 
-import "fmt"
+import (
+	"os"
+
+	"github.com/Leocanela279/gocrawl/internal/crawler"
+)
 
 func main() {
-	fmt.Println("gocrawl!")
+	url := os.Args[1]
+
+	crawler.Get(url)
 }
